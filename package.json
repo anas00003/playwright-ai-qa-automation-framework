@@ -1,0 +1,24 @@
+{
+  "name": "playwright-ai-qa-automation-framework",
+  "version": "1.0.0",
+  "description": "Public-safe AI-assisted Playwright QA automation framework with TypeScript, Page Object Model, reusable utilities, test data handling, CI execution, and professional QA documentation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:list": "playwright test --list",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["playwright", "automation", "qa", "testing", "typescript"],
+  "author": "Anas Ahmad",
+  "license": "MIT",
+  "dependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.7.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^6.0.3"
+  }
+}
